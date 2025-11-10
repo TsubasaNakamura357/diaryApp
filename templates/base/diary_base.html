@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title class="button">日記アプリ</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'diary/css/base.css' %}">
+</head>
+<body>
+    <h1><a href="{% url 'diary:index' %}">日記アプリ</a></h1>
+    {% block body %}
+    {% endblock %}
+</body>
+</html>
